@@ -29,6 +29,27 @@ a:focus-visible{outline:3px solid #1F7A4D;outline-offset:3px}
   #contact{margin-left:-16px !important;margin-right:-16px !important;padding-left:16px !important;padding-right:16px !important}
   .flow-step{border-left:0 !important;padding-left:0 !important;border-top:1px solid #D9D1C5}
 }
+
+/* team showcase */
+.ts-cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));column-gap:64px}
+.ts-cases article{padding:36px 0;border-bottom:1px solid #D9D1C5}
+.ts-cases h3,.ts-did h4{margin:0;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.ts-cases h3{font-size:30px;margin:12px 0}
+.ts-cases p{margin:0;font-size:17px;line-height:1.75;color:#2E2B27}
+.ts-label{font-size:13px;letter-spacing:.08em;color:#5E5850}
+.ts-sub{margin:56px 0 0;font-weight:700;font-size:30px;letter-spacing:-.01em;line-height:1.2}
+.ts-note{margin:12px 0 0;font-size:17px;line-height:1.7;color:#3A3631;max-width:760px}
+.ts-did{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 48px;margin-top:24px}
+.ts-did>div{padding:24px 0;border-top:1px solid #D9D1C5}
+.ts-did h4{font-size:21px;margin-bottom:8px}
+.ts-did p{margin:0;font-size:16px;line-height:1.7;color:#3A3631}
+.ts-team{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.ts-team .ph{aspect-ratio:4/5;background:#E2DACE;overflow:hidden;display:block}
+.ts-team img,.ts-team svg{display:block;width:100%;height:100%;object-fit:cover}
+.ts-team b{display:block;margin-top:12px;font-size:17px}
+.ts-team span.r{display:block;font-size:15px;line-height:1.5;color:#5E5850}
+@media (max-width:900px){.ts-team{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.ts-team{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -36,7 +57,7 @@ a:focus-visible{outline:3px solid #1F7A4D;outline-offset:3px}
 <header style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap">
 <div style="font-weight: 700; font-size: 18px; letter-spacing: -0.01em">Dennis Chen</div>
 <nav class="nav" aria-label="Sections" style="display: flex; gap: 28px; flex-wrap: wrap; font-size: 15px; font-weight: 500">
-<a href="#work">Work</a><a href="#approach">Approach</a><a href="#contact">Contact</a>
+<a href="#work">Work</a><a href="#team">Team</a><a href="#approach">Approach</a><a href="#contact">Contact</a>
 </nav>
 <div class="mono" style="font-size: 13px; letter-spacing: 0.08em; color: #3A3631">TAIPEI, TAIWAN</div>
 </header>
@@ -109,6 +130,19 @@ a:focus-visible{outline:3px solid #1F7A4D;outline-offset:3px}
 <div class="mono" style="font-size: 13px; line-height: 1.6; color: #5E5850">n8n · LINE · RAG · Google Calendar</div>
 </article>
 </div>
+</section>
+
+<section id="team" style="margin-top: 128px">
+<div style="border-bottom: 1.5px solid #1A1814; padding-bottom: 20px"><h2 class="h2-big" style="margin: 0; font-weight: 800; font-size: 56px; letter-spacing: -0.02em; line-height: 1.05">Team showcase</h2></div>
+<div class="ts-cases">
+<article><div class="mono ts-label">CUSTOMER SERVICE · MY MAIN PROJECT</div><h3>Case escalation system</h3><p>For a restaurant chain’s service center. Complaints that can’t be solved on the phone go to the store, and the system tracks each one until it closes.</p></article>
+<article><div class="mono ts-label">FOOD WHOLESALE · TEAM WORK</div><h3>AI operations system</h3><p>For a small food wholesaler whose orders, purchasing and stock all depended on one owner. I built the UI/UX page of the team’s showcase, not this system.</p></article>
+</div>
+<h3 class="ts-sub">What I built in the case escalation system</h3>
+<p class="ts-note">23 of my pull requests were merged between December 7 and 17, 2026, built with Claude Code in a shared team repository.</p>
+<div class="ts-did"><div><h4>Mobile and tablet interface</h4><p>Designed the store-side phone layout for to-dos and case pages, then rolled a separate theme out to phones and tablets by role.</p></div><div><h4>Case board, site theme and login</h4><p>Rebuilt the case board styling on shared color variables, extended the theme across the site, and redesigned the login page.</p></div><div><h4>AI extraction and urgency summary</h4><p>Let agents extract case fields from a transcript with Gemini, added an editable urgency summary, and tuned results against an answer key.</p></div><div><h4>Overdue rules and reminders</h4><p>Reworked when a reply deadline restarts, showed deadlines on the board, and automated reminders to stores and area managers.</p></div><div><h4>Help requests and notifications</h4><p>Built the back-and-forth between stores and agents, single-case access for people who are mentioned, and optional phone push alerts.</p></div><div><h4>Launch setup and testing</h4><p>Added checks that keep demo and live data apart, first-time account setup, and mobile layout tests. AI played 6 user roles and found 12 issues.</p></div></div>
+<h3 class="ts-sub">The showcase team</h3>
+<ul class="ts-team"><li><span class="ph"><img src="portrait.jpg" alt="Portrait of Dennis Chen"></span><b>Dennis Chen</b><span class="r">AI adoption and automation</span></li><li><span class="ph"><svg viewBox="0 0 80 100" aria-hidden="true"><circle cx="40" cy="40" r="16" fill="#B9AE9F"/><path d="M8 100c0-22 14-34 32-34s32 12 32 34z" fill="#B9AE9F"/></svg></span><b>Member 1</b><span class="r">Data and AI</span></li><li><span class="ph"><svg viewBox="0 0 80 100" aria-hidden="true"><circle cx="40" cy="40" r="16" fill="#B9AE9F"/><path d="M8 100c0-22 14-34 32-34s32 12 32 34z" fill="#B9AE9F"/></svg></span><b>Member 2</b><span class="r">People strategy</span></li><li><span class="ph"><svg viewBox="0 0 80 100" aria-hidden="true"><circle cx="40" cy="40" r="16" fill="#B9AE9F"/><path d="M8 100c0-22 14-34 32-34s32 12 32 34z" fill="#B9AE9F"/></svg></span><b>Member 3</b><span class="r">Interface design</span></li><li><span class="ph"><svg viewBox="0 0 80 100" aria-hidden="true"><circle cx="40" cy="40" r="16" fill="#B9AE9F"/><path d="M8 100c0-22 14-34 32-34s32 12 32 34z" fill="#B9AE9F"/></svg></span><b>Member 4</b><span class="r">Product and market research</span></li><li><span class="ph"><svg viewBox="0 0 80 100" aria-hidden="true"><circle cx="40" cy="40" r="16" fill="#B9AE9F"/><path d="M8 100c0-22 14-34 32-34s32 12 32 34z" fill="#B9AE9F"/></svg></span><b>Member 5</b><span class="r">Software development</span></li></ul>
 </section>
 
 <section id="approach" style="margin-top: 128px">
