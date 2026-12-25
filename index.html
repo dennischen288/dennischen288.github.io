@@ -50,6 +50,13 @@ a:focus-visible{outline:3px solid #1F7A4D;outline-offset:3px}
 .ts-team span.r{display:block;font-size:15px;line-height:1.5;color:#5E5850}
 @media (max-width:900px){.ts-team{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:640px){.ts-team{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pj-link{text-decoration:underline transparent;text-decoration-thickness:2px;text-underline-offset:5px;transition:text-decoration-color .2s}
+.pj-end{white-space:nowrap}
+.pj-link svg{width:.62em;height:.62em;margin-left:.3em;color:#1F7A4D;transition:transform .2s}
+.pj-more{align-self:flex-start;font-size:13px;line-height:1.6;color:#1F7A4D;text-underline-offset:4px}
+.pj-link:hover,.pj-more:hover{color:#1A1814}.pj-link:hover{text-decoration-color:#1F7A4D}
+.pj-link:hover svg{transform:translate(2px,-2px)}
+@media (prefers-reduced-motion:reduce){.pj-link,.pj-link svg{transition:none}}
 </style>
 </head>
 <body>
@@ -95,7 +102,8 @@ a:focus-visible{outline:3px solid #1F7A4D;outline-offset:3px}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); column-gap: 64px">
 <article style="padding: 36px 0; border-bottom: 1px solid #D9D1C5; display: flex; flex-direction: column; gap: 12px">
 <div class="mono" style="font-size: 13px; letter-spacing: 0.08em; color: #5E5850">01 · TEAM</div>
-<h3 style="margin: 0; font-weight: 700; font-size: 30px; letter-spacing: -0.01em; line-height: 1.2">Customer Service Case Escalation Tracker</h3>
+<h3 style="margin: 0; font-weight: 700; font-size: 30px; letter-spacing: -0.01em; line-height: 1.2"><a class="pj-link" href="https://github.com/dennischen288/case-escalation-tracker">Customer Service Case Escalation <span class="pj-end">Tracker<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a></h3>
+<a class="mono pj-more" href="https://github.com/dennischen288/case-escalation-tracker">View on GitHub</a>
 <p style="margin: 0; font-size: 17px; line-height: 1.75; color: #2E2B27">AI fills in the case fields and an urgency summary from the call transcript. Agents check them and escalate in one click, with no repeated copy-and-paste, and overdue cases trigger reminder emails automatically. I designed the mobile UI/UX by showing AI screen recordings, and had AI play 6 user roles to find 12 issues.</p>
 <div class="mono" style="font-size: 13px; line-height: 1.6; color: #5E5850">Gemini · Django · React · PostgreSQL · Claude Code · deployed on Google Cloud (GCP)</div>
 </article>
